@@ -55,6 +55,7 @@ My portfolio: https://itdp-kiri0004-ai-production.up.railway.app/
 <details>
   <summary><b>📚 Badges</b></summary>
   
+[![Google AI Essentials](https://images.credly.com/size/110x110/images/ea3eec65-ddad-4242-9c59-1defac0fa2d9/image.png)](https://www.credly.com/badges/7e841ed8-d3d4-4a69-a85d-2c398f624aa6/public_url)
 [![Photoshop](https://certiport.pearsonvue.com/getattachment/Certifications/Adobe/ACP/Badging/Photoshop/Adobe_Certified_Professional_Adobe_Photoshop_digital_badge.png?lang=en-US&width=110&height=110&ext=.png)](https://www.credly.com/badges/9a6c2099-d5ed-4681-8e8e-751e24e7b1f2/public_url)
 [![Adobe Illustrator](https://certiport.pearsonvue.com/getattachment/Certifications/Adobe/ACP/Badging/Illustrator/Adobe_Certified_Professional_Adobe_Illustrator_digital_badge.png?lang=en-US&width=110&height=110&ext=.png)](https://www.credly.com/badges/58abd812-bd05-4205-8fa6-b8cc3450df48/public_url)
 [![Visual Design](https://certiport.pearsonvue.com/getattachment/97c5f949-0d3d-49e5-aae7-f35b3278f521/Adobe_Certified_Professional_Visual_Design_digital_badge.png?lang=en-US&width=110&height=110&ext=.png)](https://www.credly.com/badges/2e874695-9d59-42ee-a8a6-a92d53cec738/public_url)
